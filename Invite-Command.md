@@ -1,0 +1,1 @@
+Invite the bot to your own server with this command.
