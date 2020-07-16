@@ -1,0 +1,9 @@
+This command is to generate an URL to [Google](https://google.com). 
+
+Examples:
+
+1. !search dog
+
+2. !search cat
+
+3. !search food
